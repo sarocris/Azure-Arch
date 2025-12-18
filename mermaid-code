@@ -1,0 +1,135 @@
+flowchart TD
+    A[<b>Azure Services Deep Dive</b><br><font size=2>Complete Azure Service Catalog</font>]
+    
+    %% ========== COMPUTE ==========
+    A --> C[<b>COMPUTE ⚡</b>]
+    C --> C1[Virtual Machines<br><font size=2>Windows/Linux VMs</font>]
+    C --> C2[Azure Kubernetes Service<br><font size=2>Managed Kubernetes</font>]
+    C --> C3[App Service<br><font size=2>Web Apps, APIs, Mobile Backends</font>]
+    C --> C4[Azure Functions<br><font size=2>Serverless Functions</font>]
+    C --> C5[Container Instances<br><font size=2>Serverless Containers</font>]
+    C --> C6[VM Scale Sets<br><font size=2>Auto-scaling VM Groups</font>]
+    C --> C7[Azure Batch<br><font size=2>HPC & Parallel Computing</font>]
+    C --> C8[Service Fabric<br><font size=2>Microservices Platform</font>]
+    C --> C9[Azure Spring Apps<br><font size=2>Managed Spring Boot</font>]
+    
+    %% ========== STORAGE ==========
+    C --> S[<b>STORAGE 💾</b>]
+    S --> S1[Blob Storage<br><font size=2>Object Storage</font>]
+    S --> S2[Azure SQL Database<br><font size=2>Managed SQL Server</font>]
+    S --> S3[Cosmos DB<br><font size=2>Globally Distributed NoSQL</font>]
+    S --> S4[Azure Files<br><font size=2>Managed File Shares</font>]
+    S --> S5[Azure Cache for Redis<br><font size=2>In-memory Cache</font>]
+    S --> S6[Managed Disks<br><font size=2>Persistent VM Disks</font>]
+    S --> S7[Data Lake Storage<br><font size=2>Big Data Analytics Storage</font>]
+    S --> S8[Queue Storage<br><font size=2>Message Queuing</font>]
+    S --> S9[Table Storage<br><font size=2>NoSQL Key-Value Store</font>]
+    S --> S10[Azure NetApp Files<br><font size=2>Enterprise File Storage</font>]
+    S --> S11[Backup & Site Recovery<br><font size=2>Disaster Recovery</font>]
+    
+    %% ========== NETWORKING ==========
+    S --> N[<b>NETWORKING 🔗</b>]
+    N --> N1[Virtual Network<br><font size=2>Private Cloud Network</font>]
+    N --> N2[Load Balancer<br><font size=2>Layer 4 Load Balancing</font>]
+    N --> N3[Application Gateway<br><font size=2>Layer 7 Load Balancing</font>]
+    N --> N4[Azure Firewall<br><font size=2>Cloud Native Firewall</font>]
+    N --> N5[Private Endpoint<br><font size=2>Private Service Access</font>]
+    N --> N6[Front Door<br><font size=2>Global Web App Acceleration</font>]
+    N --> N7[ExpressRoute<br><font size=2>Private Network Connection</font>]
+    N --> N8[VPN Gateway<br><font size=2>Site-to-Site VPN</font>]
+    N --> N9[DNS Private Resolver<br><font size=2>DNS Query Resolution</font>]
+    N --> N10[Bastion<br><font size=2>Secure VM Access</font>]
+    N --> N11[Traffic Manager<br><font size=2>DNS-based Traffic Routing</font>]
+    N --> N12[NAT Gateway<br><font size=2>Outbound Internet Access</font>]
+    
+    %% ========== DATABASES ==========
+    N --> DB[<b>DATABASES 🗄️</b>]
+    DB --> DB1[Azure SQL<br><font size=2>SQL Database, MI, VM</font>]
+    DB --> DB2[Cosmos DB APIs<br><font size=2>SQL, MongoDB, Cassandra, Gremlin</font>]
+    DB --> DB3[PostgreSQL<br><font size=2>Managed PostgreSQL</font>]
+    DB --> DB4[MySQL<br><font size=2>Managed MySQL</font>]
+    DB --> DB5[MariaDB<br><font size=2>Managed MariaDB</font>]
+    DB --> DB6[Azure Cache for Redis<br><font size=2>In-memory Data Store</font>]
+    DB --> DB7[Database for PostgreSQL Hyperscale<br><font size=2>Massively Scalable PostgreSQL</font>]
+    DB --> DB8[SQL Data Warehouse<br><font size=2>Analytics Data Warehouse</font>]
+    
+    %% ========== IDENTITY & SECURITY ==========
+    DB --> I[<b>SECURITY 🔐</b>]
+    I --> I1[Microsoft Entra ID<br><font size=2>Identity & Access Management</font>]
+    I --> I2[Key Vault<br><font size=2>Secrets & Certificate Management</font>]
+    I --> I3[Azure RBAC<br><font size=2>Role-Based Access Control</font>]
+    I --> I4[Conditional Access<br><font size=2>Context-Based Access Policies</font>]
+    I --> I5[DDoS Protection<br><font size=2>Distributed Denial of Service Protection</font>]
+    I --> I6[Microsoft Defender for Cloud<br><font size=2>Cloud Security Posture Management</font>]
+    I --> I7[Microsoft Sentinel<br><font size=2>SIEM & SOAR</font>]
+    I --> I8[Azure Policy<br><font size=2>Governance & Compliance</font>]
+    I --> I9[Privileged Identity Management<br><font size=2>Just-in-Time Admin Access</font>]
+    I --> I10[Managed Identity<br><font size=2>Automated Credential Management</font>]
+    
+    %% ========== AI & MACHINE LEARNING ==========
+    I --> AI[<b>AI & MACHINE LEARNING 🤖</b>]
+    AI --> AI1[Azure OpenAI Service<br><font size=2>GPT, DALL-E, Embeddings</font>]
+    AI --> AI2[Azure Machine Learning<br><font size=2>End-to-End ML Platform</font>]
+    AI --> AI3[Cognitive Services<br><font size=2>Vision, Speech, Language APIs</font>]
+    AI --> AI4[Bot Service<br><font size=2>Intelligent Chatbots</font>]
+    AI --> AI5[Azure Databricks<br><font size=2>Analytics & AI Platform</font>]
+    AI --> AI6[Synapse Analytics<br><font size=2>Analytics Service</font>]
+    AI --> AI7[Computer Vision<br><font size=2>Image Analysis</font>]
+    AI --> AI8[Azure Search<br><font size=2>AI-Powered Search</font>]
+    
+    %% ========== INTEGRATION SERVICES ==========
+    AI --> IS[<b>INTEGRATION 🔄</b>]
+    IS --> IS1[Service Bus<br><font size=2>Enterprise Messaging</font>]
+    IS --> IS2[Event Grid<br><font size=2>Event Routing</font>]
+    IS --> IS3[API Management<br><font size=2>API Gateway</font>]
+    IS --> IS4[Logic Apps<br><font size=2>Workflow Automation</font>]
+    IS --> IS5[Data Factory<br><font size=2>Data Integration</font>]
+    IS --> IS6[Event Hubs<br><font size=2>Big Data Streaming</font>]
+    IS --> IS7[Notification Hubs<br><font size=2>Push Notifications</font>]
+    IS --> IS8[Azure Relay<br><font size=2>Hybrid Connections</font>]
+    IS --> IS9[Web PubSub<br><font size=2>Real-time Messaging</font>]
+    
+    %% ========== MONITORING & MANAGEMENT ==========
+    IS --> M[<b>MONITORING 📊</b>]
+    M --> M1[Azure Monitor<br><font size=2>Unified Monitoring</font>]
+    M --> M2[Log Analytics<br><font size=2>Log Data Analysis</font>]
+    M --> M3[Application Insights<br><font size=2>Application Performance</font>]
+    M --> M4[Container Insights<br><font size=2>Container Monitoring</font>]
+    M --> M5[VM Insights<br><font size=2>Virtual Machine Monitoring</font>]
+    M --> M6[Network Watcher<br><font size=2>Network Diagnostics</font>]
+    M --> M7[Azure Dashboard<br><font size=2>Custom Monitoring Views</font>]
+    M --> M8[Azure Advisor<br><font size=2>Best Practice Recommendations</font>]
+    
+    %% ========== DEVOPS & DEVELOPER TOOLS ==========
+    M --> DT[<b>DEVOPS 🛠️</b>]
+    DT --> DT1[Azure DevOps<br><font size=2>CI/CD & Agile Planning</font>]
+    DT --> DT2[GitHub Actions<br><font size=2>Automated Workflows</font>]
+    DT --> DT3[Azure DevTest Labs<br><font size=2>Development Environments</font>]
+    DT --> DT4[Azure Artifacts<br><font size=2>Package Management</font>]
+    DT --> DT5[Azure Boards<br><font size=2>Work Tracking</font>]
+    DT --> DT6[Azure Pipelines<br><font size=2>CI/CD Automation</font>]
+    
+    %% ========== IOT & EDGE ==========
+    DT --> IoT[<b>IOT & EDGE 📶</b>]
+    IoT --> IoT1[Azure IoT Hub<br><font size=2>IoT Device Management</font>]
+    IoT --> IoT2[Azure IoT Edge<br><font size=2>Cloud Intelligence on Devices</font>]
+    IoT --> IoT3[Azure Digital Twins<br><font size=2>Digital Models of Environments</font>]
+    IoT --> IoT4[Azure Sphere<br><font size=2>Secured MCU Platform</font>]
+    IoT --> IoT5[Azure RTOS<br><font size=2>Real-time Operating System</font>]
+    
+    %% ========== MOBILE & WEB ==========
+    IoT --> MW[<b>MOBILE & WEB 📱</b>]
+    MW --> MW1[Static Web Apps<br><font size=2>Modern Web Apps</font>]
+    MW --> MW2[Mobile Apps<br><font size=2>Mobile Backend Service</font>]
+    MW --> MW3[Communication Services<br><font size=2>Voice, Video, Chat</font>]
+    MW --> MW4[Azure Maps<br><font size=2>Location APIs</font>]
+    MW --> MW5[SignalR Service<br><font size=2>Real-time Web Functionality</font>]
+    
+    %% Styles
+    classDef title fill:#0078D4,stroke:#fff,stroke-width:3px,color:#fff,font-size:20px,font-family:Arial
+    classDef category fill:#2B579A,stroke:#fff,stroke-width:2px,color:#fff,font-size:16px,font-family:Arial
+    classDef service fill:#f5f5f5,stroke:#ddd,stroke-width:1px,color:#333,font-size:12px,font-family:Arial
+    
+    class A title
+    class C,S,N,DB,I,AI,IS,M,DT,IoT,MW category
+    class C1,C2,C3,C4,C5,C6,C7,C8,C9,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,N1,N2,N3,N4,N5,N6,N7,N8,N9,N10,N11,N12,DB1,DB2,DB3,DB4,DB5,DB6,DB7,DB8,I1,I2,I3,I4,I5,I6,I7,I8,I9,I10,AI1,AI2,AI3,AI4,AI5,AI6,AI7,AI8,IS1,IS2,IS3,IS4,IS5,IS6,IS7,IS8,IS9,M1,M2,M3,M4,M5,M6,M7,M8,DT1,DT2,DT3,DT4,DT5,DT6,IoT1,IoT2,IoT3,IoT4,IoT5,MW1,MW2,MW3,MW4,MW5 service
